@@ -5,6 +5,11 @@ Areas of Interest: Data Analysis | Machine Learning | Predictive Modeling | Stat
 
 Tools & Technologies: Python | SQL | MATLAB | Power BI | Tableau | Pandas | NumPy | Scikit-learn
 
+### 📫 Connect with me
+
+- **LinkedIn:** [Grishma Bhandari](https://www.linkedin.com/in/grishma-bhandari51/)
+- **Email:** grishmabhandari961@gmail.com
+
 <!--
 **grishma076/grishma076** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
