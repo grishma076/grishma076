@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there 👋 I'm Grishma Bhandari
+Industrial Engineer interested in Data Science, Machine Learning, and Operations Research. I enjoy working with data, building predictive models, and applying analytical methods to solve real-world engineering problems.
+
+Areas of Interest: Data Analysis | Machine Learning | Predictive Modeling | Statistical Analysis | Optimization | Energy Systems
+
+Tools & Technologies: Python | SQL | MATLAB | Power BI | Tableau | Pandas | NumPy | Scikit-learn
 
 <!--
 **grishma076/grishma076** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
