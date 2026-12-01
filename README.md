@@ -5,7 +5,7 @@ Areas of Interest: Data Analysis | Machine Learning | Predictive Modeling | Stat
 
 Tools & Technologies: Python | SQL | MATLAB | Power BI | Tableau | Pandas | NumPy | Scikit-learn
 
-### 📫 Connect with me
+###  Connect with me
 
 - **LinkedIn:** [Grishma Bhandari](https://www.linkedin.com/in/grishma-bhandari51/)
 - **Email:** grishmabhandari961@gmail.com
